@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Saved model weights & archives (too large for git; train in Colab or store locally)
+*.h5
+*.keras
+*.hdf5
+*.zip
+models/*
+!models/.gitkeep
+
+# Generated training/evaluation artifacts (keep .gitkeep)
+results/*.h5
+results/*.json
+results/*.png
+!results/.gitkeep
+
+# Local TensorFlow Datasets cache if downloaded inside workspace
+tensorflow_datasets/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
